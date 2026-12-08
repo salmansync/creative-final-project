@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F6F5F0;
+    color: #141414;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-serif-editorial {
+    font-family: 'Instrument Serif', 'Playfair Display', Georgia, serif;
+  }
+}
